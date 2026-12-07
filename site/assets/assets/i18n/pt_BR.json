@@ -1,0 +1,238 @@
+{
+  "home": {
+    "title": "Início",
+    "projects": "Projetos",
+    "menu": {
+      "more": "Mais",
+      "agents": "Agentes"
+    },
+    "newProject": {
+      "title": "Novo projeto",
+      "name": "Nome",
+      "nameRequired": "Informe o nome do projeto.",
+      "description": "Descrição",
+      "cancel": "Cancelar",
+      "save": "Cadastrar",
+      "saving": "Cadastrando…",
+      "error": "Não foi possível cadastrar o projeto. Tente novamente."
+    },
+    "listError": "Não foi possível carregar os projetos. Tentar novamente",
+    "empty": {
+      "title": "Seu primeiro projeto começa aqui",
+      "description": "Cadastre um projeto para começar a organizar seu trabalho.",
+      "action": "Criar projeto"
+    }
+  },
+  "login": {
+    "email": "E-mail",
+    "emailRequired": "Informe seu e-mail.",
+    "password": "Senha",
+    "passwordRequired": "Informe sua senha.",
+    "showPassword": "Mostrar senha",
+    "hidePassword": "Ocultar senha",
+    "submit": "Entrar",
+    "loading": "Entrando…",
+    "error": "Não foi possível entrar. Confira seus dados e tente novamente."
+  },
+  "application": {
+    "listError": "Não foi possível carregar as aplicações. Tentar novamente",
+    "empty": {
+      "title": "Nenhuma aplicação por aqui",
+      "description": "Cadastre a primeira aplicação deste projeto.",
+      "action": "Criar aplicação"
+    },
+    "form": {
+      "title": "Nova aplicação",
+      "name": "Nome",
+      "nameRequired": "Informe o nome da aplicação.",
+      "description": "Descrição",
+      "type": "Tipo de aplicação",
+      "typeRequired": "Selecione o tipo de aplicação.",
+      "technology": "Tecnologia",
+      "technologyRequired": "Selecione a tecnologia.",
+      "save": "Cadastrar",
+      "saving": "Cadastrando…",
+      "error": "Não foi possível cadastrar a aplicação. Tente novamente."
+    },
+    "type": {
+      "web": "Web",
+      "desktop": "Desktop",
+      "mobile": "Mobile",
+      "backend": "Backend"
+    },
+    "technology": {
+      "rust": "Rust",
+      "react": "React",
+      "flutter": "Flutter"
+    },
+    "edit": {
+      "title": "Editar aplicação",
+      "save": "Salvar",
+      "error": "Não foi possível salvar as alterações. Tente novamente."
+    },
+    "actions": {
+      "menu": "Opções da aplicação",
+      "edit": "Editar",
+      "disable": "Desabilitar",
+      "enable": "Habilitar",
+      "disabled": "Desabilitada",
+      "error": "Não foi possível alterar a disponibilidade da aplicação."
+    },
+    "tab": "Aplicações"
+  },
+  "agents": {
+    "title": "Agentes",
+    "listError": "Não foi possível carregar os agentes. Tentar novamente",
+    "empty": {
+      "title": "Nenhum agente por aqui",
+      "description": "Cadastre um agente para usar em seus projetos.",
+      "action": "Criar agente"
+    },
+    "form": {
+      "title": "Novo agente",
+      "name": "Nome",
+      "nameRequired": "Informe o nome do agente.",
+      "description": "Descrição",
+      "contentRequired": "Informe as instruções do agente.",
+      "cancel": "Cancelar",
+      "save": "Cadastrar",
+      "saving": "Cadastrando…",
+      "error": "Não foi possível cadastrar o agente. Tente novamente."
+    },
+    "status": {
+      "draft": "Rascunho",
+      "published": "Publicado",
+      "deleted": "Excluído",
+      "finished": "Concluído"
+    },
+    "actions": {
+      "menu": "Opções do agente"
+    },
+    "edit": {
+      "title": "Editar agente",
+      "status": "Status",
+      "save": "Salvar",
+      "saving": "Salvando…",
+      "error": "Não foi possível salvar as alterações. Tente novamente."
+    },
+    "remove": {
+      "title": "Remover agente?",
+      "confirmation": "O agente “%s” será removido da lista.",
+      "error": "Não foi possível remover o agente. Tente novamente."
+    }
+  },
+  "skills": {
+    "title": "Skills de %s",
+    "listError": "Não foi possível carregar as skills. Tentar novamente",
+    "empty": {
+      "title": "Nenhuma skill cadastrada",
+      "description": "Este agente ainda não tem skills vinculadas.",
+      "action": "Criar skill"
+    },
+    "status": {
+      "draft": "Rascunho",
+      "published": "Publicada",
+      "deleted": "Excluída",
+      "finished": "Finalizada"
+    },
+    "form": {
+      "title": "Nova skill",
+      "name": "Nome",
+      "nameRequired": "Informe o nome da skill.",
+      "description": "Descrição",
+      "contentRequired": "Informe as instruções da skill.",
+      "save": "Cadastrar",
+      "saving": "Cadastrando…",
+      "error": "Não foi possível cadastrar a skill. Tente novamente."
+    },
+    "actions": {
+      "menu": "Opções da skill"
+    },
+    "edit": {
+      "title": "Editar skill",
+      "status": "Status",
+      "save": "Salvar",
+      "saving": "Salvando…",
+      "error": "Não foi possível salvar as alterações. Tente novamente."
+    },
+    "remove": {
+      "title": "Remover skill?",
+      "confirmation": "A skill “%s” será removida da lista.",
+      "cancel": "Cancelar",
+      "error": "Não foi possível remover a skill. Tente novamente."
+    },
+    "preview": {
+      "title": "Visualizar instruções",
+      "empty": "Instruções não preenchidas"
+    }
+  },
+  "contentCardMenu": {
+    "view": "Visualizar",
+    "edit": "Editar",
+    "remove": "Remover"
+  },
+  "instructions": {
+    "label": "Instruções",
+    "empty": "Não preenchidas",
+    "filled": "Preenchidas",
+    "add": "Preencher instruções",
+    "edit": "Editar instruções",
+    "preview": "Visualizar instruções",
+    "apply": "Aplicar"
+  },
+  "executionStatus": {
+    "idle": "Inativo",
+    "queued": "Na fila",
+    "running": "Em execução",
+    "failed": "Falhou",
+    "blocked": "Bloqueado"
+  },
+  "specs": {
+    "tab": "Specs",
+    "listError": "Não foi possível carregar as specs. Tentar novamente",
+    "empty": {
+      "title": "Nenhuma spec por aqui",
+      "description": "Crie a primeira spec deste projeto.",
+      "action": "Criar spec"
+    },
+    "form": {
+      "create": "Nova spec",
+      "edit": "Editar spec",
+      "name": "Nome",
+      "nameRequired": "Informe o nome da spec.",
+      "contentRequired": "Informe as instruções da spec.",
+      "register": "Cadastrar",
+      "save": "Salvar",
+      "saving": "Salvando…",
+      "error": "Não foi possível salvar a spec. Tente novamente."
+    },
+    "status": {
+      "draft": "Rascunho",
+      "published": "Publicada",
+      "running": "Em execução",
+      "finished": "Concluída",
+      "failed": "Falhou"
+    },
+    "actions": {
+      "menu": "Opções da spec",
+      "select": "Selecionar",
+      "deselect": "Desselecionar",
+      "viewLog": "Ver log"
+    },
+    "launch": {
+      "button": "%s · lançar specs selecionadas",
+      "error": "Não foi possível lançar o lote. Verifique as aplicações vinculadas e tente novamente."
+    },
+    "creationDate": {
+      "label": "%s %s",
+      "unknown": "Data de criação indisponível"
+    },
+    "log": {
+      "title": "Log da spec",
+      "status": "Status",
+      "details": "Detalhes",
+      "copy": "Copiar log",
+      "copied": "Log copiado"
+    }
+  }
+}
