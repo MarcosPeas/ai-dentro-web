@@ -227,6 +227,10 @@
       "label": "%s %s",
       "unknown": "Data de criação indisponível"
     },
+    "content": {
+      "copy": "Copiar conteúdo da spec",
+      "copied": "Conteúdo da spec copiado"
+    },
     "log": {
       "title": "Log da spec",
       "status": "Status",
