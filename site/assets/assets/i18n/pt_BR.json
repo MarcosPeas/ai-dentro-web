@@ -187,7 +187,71 @@
     "failed": "Falhou",
     "blocked": "Bloqueado"
   },
+  "entities": {
+    "tab": "Entidades",
+    "listError": "Não foi possível carregar as entidades. Tentar novamente",
+    "empty": {
+      "title": "Nenhuma entidade por aqui",
+      "description": "Crie a primeira entidade deste projeto.",
+      "action": "Criar entidade"
+    },
+    "form": {
+      "create": "Nova entidade",
+      "edit": "Editar entidade",
+      "name": "Nome",
+      "nameRequired": "Informe o nome.",
+      "register": "Cadastrar",
+      "save": "Salvar",
+      "saving": "Salvando…",
+      "error": "Não foi possível salvar a entidade. Tente novamente."
+    },
+    "summary": "Versão %s · Campos: %s · Enums: %s",
+    "menu": "Opções da entidade",
+    "generate": {
+      "title": "Gerar spec",
+      "forEntity": "Gerar spec para %s",
+      "application": "Aplicação",
+      "hint": "Digite o nome da aplicação",
+      "saving": "Gerando…",
+      "success": "Spec criada como rascunho na aba Specs.",
+      "error": "Não foi possível gerar a spec. Tente novamente."
+    },
+    "delete": "Excluir entidade",
+    "confirm": "Excluir a entidade “%s”? Esta ação não pode ser desfeita.",
+    "deleteError": "Não foi possível excluir a entidade. Tente novamente.",
+    "cancel": "Cancelar",
+    "remove": "Excluir",
+    "apply": "Aplicar",
+    "removeMember": "Remover %s",
+    "fields": "Campos",
+    "field": "Campo",
+    "addField": "Adicionar campo",
+    "fieldType": "Tipo de campo",
+    "dataType": "Tipo de dado",
+    "singleType": "Cardinalidade",
+    "rules": "Regras de negócio",
+    "rule": "Regra de negócio",
+    "addRule": "Adicionar regra",
+    "add": "Adicionar",
+    "removeRule": "Remover regra %s",
+    "final": "Imutável",
+    "autoCreate": "Preencher ao criar",
+    "autoUpdate": "Preencher ao atualizar",
+    "enums": "Enums",
+    "enum": "Enum",
+    "addEnum": "Adicionar enum",
+    "values": "Valores (um por linha)",
+    "valuesRequired": "Informe pelo menos um valor.",
+    "local": "Enum local"
+  },
   "specs": {
+    "delete": {
+      "title": "Excluir spec",
+      "confirm": "Excluir a spec “%s”? Esta ação não pode ser desfeita.",
+      "cancel": "Cancelar",
+      "action": "Excluir",
+      "error": "Não foi possível excluir a spec. Verifique o status e tente novamente."
+    },
     "tab": "Specs",
     "listError": "Não foi possível carregar as specs. Tentar novamente",
     "empty": {
