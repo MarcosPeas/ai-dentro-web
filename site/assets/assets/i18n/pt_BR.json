@@ -342,6 +342,13 @@
       "action": "Excluir",
       "error": "Não foi possível excluir a spec. Verifique o status e tente novamente."
     },
+    "archive": {
+      "title": "Arquivar spec",
+      "confirm": "Arquivar a spec “%s”? Esta ação não pode ser desfeita.",
+      "cancel": "Cancelar",
+      "action": "Arquivar",
+      "error": "Não foi possível arquivar a spec. Verifique o status e tente novamente."
+    },
     "tab": "Specs",
     "listError": "Não foi possível carregar as specs. Tentar novamente",
     "empty": {
@@ -371,7 +378,8 @@
       "menu": "Opções da spec",
       "select": "Selecionar",
       "deselect": "Desselecionar",
-      "viewLog": "Ver log"
+      "viewLog": "Ver log",
+      "archive": "Arquivar"
     },
     "launch": {
       "button": "%s · lançar specs selecionadas",
