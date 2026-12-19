@@ -330,6 +330,8 @@
     "enums": "Enums",
     "enum": "Enum",
     "addEnum": "Adicionar enum",
+    "variableName": "Nome da variável",
+    "variableNameRequired": "Informe o nome da variável.",
     "values": "Valores (um por linha)",
     "valuesRequired": "Informe pelo menos um valor.",
     "local": "Enum local"
